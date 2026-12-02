@@ -1,0 +1,195 @@
+# Job Assistant: what changed
+
+Every published version, newest first, with the notes from its release page. Windows and Android share version
+numbers; a release without an Android file was for Windows only.
+
+## 1.12.2 (30 Nov 2026)
+
+The Claude row in Settings, Connected accounts now shows an email: the Gmail connected in your Claude account, where your search task leaves its reports (Claude does not tell other apps its own login). Includes 1.12.1: keywords can be Upwork skills (iOS Development and Android App Development replace landing page and wordpress), and up to 30 keywords can be active.
+
+Files: Job-Assistant-1.12.2.apk (Android), Job-Assistant-Setup-1.12.2.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.12.2)
+
+## 1.12.1 (30 Nov 2026)
+
+Keywords can now be Upwork skills: a skill keyword finds the jobs that carry that Upwork skill, whatever their title says. The Upwork skills iOS Development and Android App Development replace landing page and wordpress, also in the list you have now. Up to 30 keywords can be active (was 20).
+
+Files: Job-Assistant-1.12.1.apk (Android), Job-Assistant-Setup-1.12.1.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.12.1)
+
+## 1.12.0 (30 Nov 2026)
+
+Send on Upwork now copies the option you picked and opens the job on Upwork: paste it as the cover letter, set your price and submit (the separate Open on Upwork button is gone). Settings has two tabs on both apps, General and Connections. Connections lists each connected account (Gmail, Claude, ChatGPT) with its address and a Disconnect button; Reset, in General, deletes all of Job Assistant's data on that device and starts the setup again.
+
+Files: Job-Assistant-1.12.0.apk (Android), Job-Assistant-Setup-1.12.0.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.12.0)
+
+## 1.11.1 (30 Nov 2026)
+
+On the phone, updates keep downloading with the screen locked or another app open, go on where they stopped, and Android's install screen opens when you come back. Update your search task in Claude is asked once for your PC and phone, with It's already updated for a task you already updated. Hourly jobs shorter than a month are sent. Sign in with Google on the phone works when Google leaves the address out, and the ChatGPT step explains why Job Assistant ChatGPT is needed next to OpenAI's ChatGPT app.
+
+Files: Job-Assistant-1.11.1.apk (Android), Job-Assistant-Setup-1.11.1.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.11.1)
+
+## 1.11.0 (29 Nov 2026)
+
+Search now shows jobs while the search runs, every search covers the last 2 hours (no more missed jobs), and a failed search can be started again after 15 seconds. Pairing a phone with the QR code works, and the phone's setup offers Sign in with Google. Jobs are listed newest posted first. A ChatGPT usage limit is now shown as such. On Windows, Send on Upwork opens the job on Upwork in Chrome for Claude in Chrome to fill in, and you submit it yourself.
+
+Files: Job-Assistant-1.11.0.apk (Android), Job-Assistant-Setup-1.11.0.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.11.0)
+
+## 1.10.0 (29 Nov 2026)
+
+ChatGPT now writes every proposal on the PC and the phone (the phone gets the Job Assistant ChatGPT helper app). Telegram is removed. The PC and the phone each work on their own and stay in step through Gmail.
+
+Files: Job-Assistant-1.10.0.apk (Android), Job-Assistant-Setup-1.10.0.exe (Windows), JobAssistant-ChatGPT-0.172.0.apk (ChatGPT helper for Android) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.10.0)
+
+## 1.9.15 (28 Nov 2026)
+
+Settings shows which account Codex is signed in with for your proposal profile (email and ChatGPT plan). Windows only; phones stay on 1.9.14.
+
+Files: Job-Assistant-Setup-1.9.15.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.15)
+
+## 1.9.14 (28 Nov 2026)
+
+A job you apply to (Upwork lists the proposal as submitted) leaves Jobs and shows in Submitted proposals; drafts that were never submitted stay. Links inside the proposal options are clickable and open in the browser.
+
+Files: Job-Assistant-1.9.14.apk (Android), Job-Assistant-Setup-1.9.14.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.14)
+
+## 1.9.13 (28 Nov 2026)
+
+Send on Upwork is back under every proposal option (job links rebuilt from the job id when a search left them empty). New Proposals ready notification on PC and phone: click it to open the job with its options. New draft is now Regenerate.
+
+Files: Job-Assistant-1.9.13.apk (Android), Job-Assistant-Setup-1.9.13.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.13)
+
+## 1.9.12 (27 Nov 2026)
+
+Create the task in Claude: one click copies the search task's instructions and opens the claude.ai website; create it there with an API trigger and copy the Fire URL and the token, and Job Assistant takes both from the clipboard (only a task made on the website gets a run-now key).
+
+Update in Claude: Claude lets only the website change a task made there, so with a run-now key the button copies the new instructions and opens your task's page: Edit, paste over the instructions, Save. Same task, same key. Without a key the chat update stays.
+
+The search task finds your Upwork account itself on its first run.
+
+Windows: Job-Assistant-Setup-1.9.12.exe · Android: Job-Assistant-1.9.12.apk
+
+Files: Job-Assistant-1.9.12.apk (Android), Job-Assistant-Setup-1.9.12.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.12)
+
+## 1.9.11 (27 Nov 2026)
+
+Only jobs from the last 2 hours: a job Upwork features again comes back with a Featured badge, like on Upwork.
+
+Update in Claude is one click: it changes your search task in place (its run-now key keeps working) and asks nothing; no task but the old unused ones is ever deleted.
+
+Stop on the Engine page stops everything on every device (PC, phone and the cloud task) until you press Start.
+
+Gmail: Sign in with Google (no app password needed). The run-now key is taken from the clipboard after Make the key in Claude.
+
+Windows: Job-Assistant-Setup-1.9.11.exe · Android: Job-Assistant-1.9.11.apk
+
+Files: Job-Assistant-1.9.11.apk (Android), Job-Assistant-Setup-1.9.11.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.11)
+
+## 1.9.10 (26 Nov 2026)
+
+Setup, Update in Claude and Repair in Claude now always run on Claude Opus 5.5 (whatever your default model is), and your search task is set to Opus 5.5. Send on Upwork and Open Claude also start on Opus 5.5. Everyone sees Update in Claude once.
+
+Windows: Job-Assistant-Setup-1.9.10.exe. Android: Job-Assistant-1.9.10.apk.
+
+Files: Job-Assistant-1.9.10.apk (Android), Job-Assistant-Setup-1.9.10.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.10)
+
+## 1.9.9 (26 Nov 2026)
+
+No more hourly check: Upwork is searched only when you tap Search now, and with a run-now key it starts at once (without one, the task opens in Claude for Run now). Old timer tasks are removed by Set up Claude. The app also checks for updates as soon as its window opens.
+
+Windows: Job-Assistant-Setup-1.9.9.exe. Android: Job-Assistant-1.9.9.apk.
+
+Files: Job-Assistant-1.9.9.apk (Android), Job-Assistant-Setup-1.9.9.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.9)
+
+## 1.9.8 (26 Nov 2026)
+
+Jobs that need another language than English (for example "native Swiss German speaker") and jobs meant for one freelancer the client already talked to ("Hi, as discussed...") are no longer shown; a project in or for another language, or a language that is only a plus, still is. Setup and Update in Claude open the Claude desktop app (or the Claude app on the phone); without it, its download page. Even spacing in the job facts row.
+
+Files: Job-Assistant-1.9.8.apk (Android), Job-Assistant-Setup-1.9.8.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.8)
+
+## 1.9.7 (26 Nov 2026)
+
+Writing is back on Claude Opus 5.5 (one model for everything, as before). "Update in Claude" for the hourly check is now one click: it no longer asks Claude for folder access, which Claude could refuse; it only updates the task, which already has its folder.
+
+Files: Job-Assistant-1.9.7.apk (Android), Job-Assistant-Setup-1.9.7.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.7)
+
+## 1.9.6 (26 Nov 2026)
+
+Proposals and answers are now written with Claude Opus 4.8; link research and link checks keep Claude Opus 5.5. Settings shows both. Same API key, nothing to set up again.
+
+Files: Job-Assistant-1.9.6.apk (Android), Job-Assistant-Setup-1.9.6.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.6)
+
+## 1.9.5 (26 Nov 2026)
+
+"Update in Claude" and "Repair in Claude" now do the work for you: they open the Claude desktop app (or the browser if it is not installed), paste the setup there and send it, the same as Finish in Claude. The hourly check update opens the Claude desktop app on this PC.
+
+Files: Job-Assistant-Setup-1.9.5.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.5)
+
+## 1.9.4 (26 Nov 2026)
+
+Makes sure everyone has the right scheduled tasks in Claude. The setup now creates or repairs each task one at a time (asking you to click Schedule), turns paused ones on, deletes only copies, and checks both are there. Everyone sees "Update your search tasks in Claude" once. The health banners now have Open my tasks and Repair in Claude.
+
+Files: Job-Assistant-1.9.4.apk (Android), Job-Assistant-Setup-1.9.4.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.4)
+
+## 1.9.3 (26 Nov 2026)
+
+Fixes updating on PCs where Windows refused to start the downloaded installer ("spawn UNKNOWN"): the app now tries again from another folder and through Windows itself, keeps the checked download for Try again, and if Windows Security still blocks it, says so and offers Show the installer and Open download page.
+
+Files: Job-Assistant-Setup-1.9.3.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.3)
+
+## 1.9.2 (25 Nov 2026)
+
+Fixes the Claude setup on new computers and phones. Finish in Claude now sends the setup into a new Claude chat by itself (Windows) or opens the Claude app with it ready (Android); Claude removes duplicate tasks from earlier setups; the app takes Claude's JA-SETUP line or its Gmail draft, even before Telegram is set up; a setup done on the phone reaches the PC too.
+
+Files: Job-Assistant-1.9.2.apk (Android), Job-Assistant-Setup-1.9.2.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.2)
+
+## 1.9.1 (24 Nov 2026)
+
+Already set-up users are never asked to set up again; Update in Claude refreshes your existing Claude tasks in place after updates. Connect Upwork button in setup. Jobs look like Upwork tiles with Read more, Open on Upwork and Apply at the bottom right. No team member list: your profile is your sign-in name.
+
+Files: Job-Assistant-1.9.1.apk (Android), Job-Assistant-Setup-1.9.1.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.1)
+
+## 1.9.0 (24 Nov 2026)
+
+3-step setup on Windows and Android (Gmail, Telegram, Claude and Upwork) that stays done after updates. Jobs leave the apps after 2 days. Android Generate pop-up has tabs with + and x and keeps writing in the notifications; Windows shows a Proposals ready pop-up.
+
+Files: Job-Assistant-1.9.0.apk (Android), Job-Assistant-Setup-1.9.0.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.9.0)
+
+## 1.8.5 (24 Nov 2026)
+
+Send on Upwork now sits only under the draft options, and a finished draft shows under the job by itself. The matching-links list shows only the links the options use.
+
+Files: Job-Assistant-1.8.5.apk (Android), Job-Assistant-Setup-1.8.5.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.8.5)
+
+## 1.8.4 (24 Nov 2026)
+
+Job Assistant 1.8.4 for Windows and Android.
+
+- The number next to Jobs now shows only new jobs you have not seen yet, like a notification badge. It disappears once you open Jobs.
+- Send on Upwork: finished drafts have a Send on Upwork button (job card, open draft, F1 window on Windows, job page and Generate pop-up on Android). Claude opens with the option you picked, the bid and the screening answers, prepares the proposal with the Upwork connector and shows Upwork's preview. You confirm there to submit.
+- Includes everything from 1.8.3 (updates close the app by themselves, Quit button, Claude API drafts, spinner, volume-down F1, catch-up searches).
+
+Windows: run Job-Assistant-Setup-1.8.4.exe. Android: open Job-Assistant-1.8.4.apk.
+
+Files: Job-Assistant-1.8.4.apk (Android), Job-Assistant-Setup-1.8.4.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.8.4)
+
+## 1.8.3 (24 Nov 2026)
+
+Job Assistant 1.8.3 for Windows and Android.
+
+- Updates never get stuck on "Job Assistant cannot be closed": Setup closes the app by itself and replaces the program directly.
+- Quit Job Assistant button in Settings, Account. The listener never outlives the app.
+- Drafts use the Claude API by default (Codex optional).
+- Draft proposal shows a spinner while it writes, on Windows and the phone.
+- Start manual search replaces the F1 window button. F1 still opens the pop-up for selected text.
+- Laptops whose F1 is volume-down: Settings, General, "My F1 key is the volume-down key".
+- Searches send everything posted since the last search (1 hour to 1 day), so gaps no longer lose jobs. The cloud search returns up to 180 jobs.
+- Phone: design fixes on every page.
+
+Windows: run Job-Assistant-Setup-1.8.3.exe. Android: open Job-Assistant-1.8.3.apk.
+
+Files: Job-Assistant-1.8.3.apk (Android), Job-Assistant-Setup-1.8.3.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.8.3)
+
+## 1.8.1 (23 Nov 2026)
+
+Sign in by typing your name. Updates now come from the team's GitHub releases on Windows and Android.
+
+Files: Job-Assistant-1.8.1.apk (Android), Job-Assistant-Setup-1.8.1.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.8.1)
