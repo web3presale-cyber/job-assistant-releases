@@ -1,16 +1,18 @@
-# Job Assistant releases
+# Job Assistant: updates
 
-Updates for the team's Job Assistant apps (team internal).
+Job Assistant (Upwork jobs and proposal drafts, for Windows and Android) publishes its updates here: every version is
+a release of this repository. The apps read the newest release (`latest.json` for Windows, `latest-android.json` for
+Android). When a newer version is here, Windows shows a red update bar as soon as its window opens (otherwise within
+30 minutes) and phones within 30 minutes; one click or tap installs it, and the app checks the download's size and
+SHA-256 first.
 
-- **Windows:** `Job-Assistant-Setup-<version>.exe`, described by `latest.json`
-- **Android:** `Job-Assistant-<version>.apk`, described by `latest-android.json`
+## Current version: 1.12.2 (30 Nov 2026)
 
-Every copy of the apps reads the two `latest` files of the newest release, from
-`https://github.com/web3presale-cyber/job-assistant-releases/releases/latest/download/`, when it starts and every
-30 minutes. A newer version shows a red bar with an Update button. The apps check each download against the size
-and SHA-256 sum in these files before installing it.
+The Claude row in Settings, Connected accounts now shows an email: the Gmail connected in your Claude account, where your search task leaves its reports (Claude does not tell other apps its own login). Includes 1.12.1: keywords can be Upwork skills (iOS Development and Android App Development replace landing page and wordpress), and up to 30 keywords can be active.
 
-New versions are published by the workflow in `.github/workflows/publish.yml`: the release script pushes the files
-to the branch `incoming`; the workflow checks them, publishes the release and deletes the branch.
+- Android: [Job-Assistant-1.12.2.apk](https://github.com/web3presale-cyber/job-assistant-releases/releases/download/v1.12.2/Job-Assistant-1.12.2.apk) (33.0 MB)
+- Windows: [Job-Assistant-Setup-1.12.2.exe](https://github.com/web3presale-cyber/job-assistant-releases/releases/download/v1.12.2/Job-Assistant-Setup-1.12.2.exe) (116.3 MB)
 
-Privacy policy (Gmail sign-in with Google): [PRIVACY.md](PRIVACY.md)
+[This release](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.12.2) · [All releases](https://github.com/web3presale-cyber/job-assistant-releases/releases) · [What changed in every version](CHANGELOG.md)
+
+_This page and CHANGELOG.md are written by the release script after each release (2 Dec 2026)._
