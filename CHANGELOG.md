@@ -3,6 +3,15 @@
 Every published version, newest first, with the notes from its release page. Windows and Android share version
 numbers; a release without an Android file was for Windows only.
 
+## 1.14.2 (2 Dec 2026)
+
+## Job Assistant 1.14.2 (Windows)
+
+- **The job page shows the client's full history again when Claude is your search provider.** On Windows a job page could say "The client's full history loads here when Upwork is connected for ChatGPT in Settings" and show details from hours earlier, even though Upwork was connected for ChatGPT. The app now checks that connection when it starts (when Upwork was connected for ChatGPT on this PC), and a job page you open before the check finishes says "Checking the Upwork connection…" and loads as soon as the check is done.
+- Phones stay on 1.14.1 (nothing changed for them).
+
+Files: Job-Assistant-Setup-1.14.2.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.14.2)
+
 ## 1.14.1 (2 Dec 2026)
 
 ## Job Assistant 1.14.1
