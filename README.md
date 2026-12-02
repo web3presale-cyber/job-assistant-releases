@@ -6,43 +6,35 @@ Android). When a newer version is here, Windows shows a red update bar as soon a
 30 minutes) and phones within 30 minutes; one click or tap installs it, and the app checks the download's size and
 SHA-256 first.
 
-## Current version: 1.13.0 (2 Dec 2026)
+## Current version: 1.14.0 (2 Dec 2026)
 
-**Job Assistant 1.13.0 looks and works like Upwork, on every screen.** Windows updates itself from the red bar; on Android, tap the red bar.
+## Job Assistant 1.14.0
 
-### Jobs look like Upwork
-- Job tiles as on Upwork's search page: when the job was posted, the proposals, the title, the rate or budget, experience level and duration, the description, the skills, and the client's payment verification, rating, spend and country.
-- Click or tap anywhere on a job (the tile, its title, Read more or Apply) to open the full job page, laid out as Upwork's: the description, the facts, skills and expertise, preferred qualifications, activity on the job, about the client (hire rate, open jobs, total spent, hours), the client's recent history and reviews, the client's other open jobs, and the Connects it takes to apply. Open on Upwork is on the job page.
-- **Apply on the job page** starts writing your 3 proposals and takes you back to the job list, so you can keep looking at jobs while they are written.
-- **Interviewing 2** on a job means the client is interviewing 2 freelancers for that job (Upwork's own count), shown next to Invites sent and Hiring.
+### Generations
+- Every job you ask proposals for moves from Jobs to the new **Generations** page, so the Jobs page keeps only the jobs you have not looked at yet.
+- Generations look like the job tiles and say where the proposals are: waiting, being written (on your PC or your phone), ready, or why they could not be written.
+- The proposals finish on whichever of your devices is on: if the PC or the phone that started them goes off, the other one takes over after 15 minutes, and both show the result.
+- A job stays in Generations for 10 hours. If you applied to it on Upwork it moves to Submitted proposals; otherwise it goes to the Trash, which is at the top of the page (a small bin on each tile moves one there by hand). Restore brings it back; the Trash empties itself after 24 hours.
 
-### Current counts, within Upwork's rules
-- Every search refreshes the proposals and activity counts of the jobs it finds again, at no extra cost.
-- Opening a job page reads it again from Upwork when what is shown is more than 10 minutes old; Refresh reads it at once.
-- Nothing checks Upwork on a timer: Upwork's API terms do not allow monitoring or polling job postings.
+### The phone looks like Upwork's app
+- A bottom menu: Jobs, Proposals, Generations, Keywords and Settings, with Upwork's style of icons. The side menu still has every page.
+- "Search for jobs" with Filters beside it, and job tiles laid out like Upwork's: the client's activity, "Posted … • Proposals: …", the title, the facts line, the skills, the payment badge with the stars, what the client spent and where they are.
+- Job Details like Upwork's, with Apply now at the bottom.
+- A new client (Upwork's search says nothing about the client) shows "$0 spent" and "Payment unverified", on Windows too.
 
-### Your Upwork profile in the corner
-- Your Upwork name and Connects at the bottom of the menu, read with your searches, with a refresh button ("Connects: soon" until the first read). Upwork's API gives no profile photo, so your initials show.
+### The job page
+- "Skills that match your profile" from your own Upwork profile, and the client's industry, company size, "Member since" and "Last viewed by client" whenever Upwork's answer has them.
+- Windows: the description and the right column (Connects, About the client, Activity on this job) scroll on their own, each under the mouse.
 
-### Search with ChatGPT or Claude
-- Choose the default search provider, and whether the other one takes over when it cannot search (in the setup, and in Settings, Connections). ChatGPT searches on your own PC or phone: Install ChatGPT (if needed), then Connect Upwork on Upwork's own page.
+### Within Upwork's limits, faster
+- Reads from Upwork follow Upwork's published limits for its MCP connection, with room to spare: a search at most every 5 seconds and a read every 4 seconds (it was one request every 13 seconds), with hourly and daily ceilings well under Upwork's.
 
-### More jobs from your keywords
-- "ios" and "android" are added as keywords (words in the job title), next to the iOS Development and Android App Development skills.
+### Team
+- Luka replaces Marko in the team sign-in (same team password).
 
-### Fits every screen
-- Windows: from a small laptop window (640 x 480) to a 4K screen or TV, where the whole app is drawn larger so the text stays readable.
-- Android: from the smallest phones to tablets, where the menu stays open beside the page as on the PC.
+- Android: [Job-Assistant-1.14.0.apk](https://github.com/web3presale-cyber/job-assistant-releases/releases/download/v1.14.0/Job-Assistant-1.14.0.apk) (33.2 MB)
+- Windows: [Job-Assistant-Setup-1.14.0.exe](https://github.com/web3presale-cyber/job-assistant-releases/releases/download/v1.14.0/Job-Assistant-Setup-1.14.0.exe) (116.3 MB)
 
-### Cleaner
-- One Job Assistant at a time: opening it again brings the open window forward.
-- Updates leave nothing old behind: Windows already removed the old version's files; the phone now also deletes the downloaded update once it is installed.
-
-Full job postings are kept for 24 hours.
-
-- Android: [Job-Assistant-1.13.0.apk](https://github.com/web3presale-cyber/job-assistant-releases/releases/download/v1.13.0/Job-Assistant-1.13.0.apk) (33.1 MB)
-- Windows: [Job-Assistant-Setup-1.13.0.exe](https://github.com/web3presale-cyber/job-assistant-releases/releases/download/v1.13.0/Job-Assistant-Setup-1.13.0.exe) (116.3 MB)
-
-[This release](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.13.0) · [All releases](https://github.com/web3presale-cyber/job-assistant-releases/releases) · [What changed in every version](CHANGELOG.md)
+[This release](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.14.0) · [All releases](https://github.com/web3presale-cyber/job-assistant-releases/releases) · [What changed in every version](CHANGELOG.md)
 
 _This page and CHANGELOG.md are written by the release script after each release (2 Dec 2026)._
