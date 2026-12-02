@@ -3,6 +3,19 @@
 Every published version, newest first, with the notes from its release page. Windows and Android share version
 numbers; a release without an Android file was for Windows only.
 
+## 1.14.1 (2 Dec 2026)
+
+## Job Assistant 1.14.1
+
+### Full job details right away, everywhere
+- **A job you open during a search** is read by that search next, between its own requests (a few seconds), instead of "Wait for the current search to finish". On the phone, Refresh on a job page works during a search too.
+- **Jobs from Claude's searches** (Search now with Claude) get their full job page read as soon as they arrive: the newest 6 of each search, one at a time, within Upwork's limits. Your PC reads them when Upwork is connected for ChatGPT on it; your phone reads them only when no such PC is around. Jobs from Upwork's alert emails are not read this way, and nothing is read on a timer.
+- **A job page read on your PC shows on your phone, and the other way round**, so the other device has the client's details at once and does not read them again.
+- A ChatGPT search you start while those pages are being read goes first.
+- If Upwork pauses job pages for a minute, the remaining ones load when you open them.
+
+Files: Job-Assistant-1.14.1.apk (Android), Job-Assistant-Setup-1.14.1.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.14.1)
+
 ## 1.14.0 (2 Dec 2026)
 
 ## Job Assistant 1.14.0
