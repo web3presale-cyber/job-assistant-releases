@@ -3,6 +3,16 @@
 Every published version, newest first, with the notes from its release page. Windows and Android share version
 numbers; a release without an Android file was for Windows only.
 
+## 1.15.1 (3 Dec 2026)
+
+## Job Assistant 1.15.1 (Windows and Android)
+
+- **ChatGPT is now the default search provider.** Search now uses ChatGPT first. If ChatGPT can't start (for example, it isn't connected to Upwork yet), Claude takes over by itself.
+- **You can change it any time.** On Windows: Settings, Search providers. On the phone: Settings, Search provider. Your choice stays after updates.
+- **Fixed on Windows:** quitting the app (for example right after opening it, or during an update) could show an error box and keep the app from closing.
+
+Files: Job-Assistant-1.15.1.apk (Android), Job-Assistant-Setup-1.15.1.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.15.1)
+
 ## 1.15.0 (3 Dec 2026)
 
 ## Job Assistant 1.15.0 (Windows and Android)
