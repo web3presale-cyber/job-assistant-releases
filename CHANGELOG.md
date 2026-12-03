@@ -3,6 +3,17 @@
 Every published version, newest first, with the notes from its release page. Windows and Android share version
 numbers; a release without an Android file was for Windows only.
 
+## 1.15.2 (3 Dec 2026)
+
+## Job Assistant 1.15.2 (Windows and Android)
+
+- **Proposals no longer fail because of short ChatGPT hiccups.** When ChatGPT can't start or loses its connection for a moment, Job Assistant tries again by itself.
+- **Proposals no longer fail because of links.** If fewer than four matching links are found, Job Assistant searches once more, then writes the proposals with the links it found.
+- **Searches no longer stop when ChatGPT skips a request.** ChatGPT is asked again, so the search finishes.
+- **Phone:** the Filters button next to the search is now just the icon.
+
+Files: Job-Assistant-1.15.2.apk (Android), Job-Assistant-Setup-1.15.2.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.15.2)
+
 ## 1.15.1 (3 Dec 2026)
 
 ## Job Assistant 1.15.1 (Windows and Android)
