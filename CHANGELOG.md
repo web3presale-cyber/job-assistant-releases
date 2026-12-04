@@ -3,6 +3,19 @@
 Every published version, newest first, with the notes from its release page. Windows and Android share version
 numbers; a release without an Android file was for Windows only.
 
+## 1.16.0 (4 Dec 2026)
+
+## Job Assistant 1.16.0 (Windows and Android)
+
+- **Notices show once and close themselves.** A notice (a search problem, Checks are paused, jobs moved to Submitted proposals) has an X in its corner and goes 30 seconds after you saw it; it doesn't come back. Setup banners stay until the setup is done.
+- **The update of your search task in Claude is checked.** After Update in Claude, Job Assistant waits for the task itself to confirm it has the new instructions (Claude's note, or your next search) and asks again if the update didn't take. Update your task once now: it brings the client details with every job.
+- **Client details come with the search.** Spend (also $0), payment verification, rating, proposals and interviews show as soon as a job appears, with no extra Upwork requests.
+- **No more jobs that aren't development work.** Customer support, social media, business development and similar jobs aren't added at all, and the Hidden list is gone. Jobs that might be development work are still added, so no good project is skipped.
+- **Integration and backend jobs get proposals without links**, with a clear plan of the work and an offer to walk the client through it on a call.
+- **Windows:** dropdowns in the app's own style, and the job page header lined up like on Upwork. Both apps write each country one way ("United States", not "USA").
+
+Files: Job-Assistant-1.16.0.apk (Android), Job-Assistant-Setup-1.16.0.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.16.0)
+
 ## 1.15.3 (4 Dec 2026)
 
 ## Job Assistant 1.15.3 (Windows and Android)
