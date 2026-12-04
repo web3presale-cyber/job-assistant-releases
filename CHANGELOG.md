@@ -3,6 +3,16 @@
 Every published version, newest first, with the notes from its release page. Windows and Android share version
 numbers; a release without an Android file was for Windows only.
 
+## 1.15.3 (4 Dec 2026)
+
+## Job Assistant 1.15.3 (Windows and Android)
+
+- **A failed search no longer makes you wait.** If a search ends with an error, you can search again after 15 seconds, with either ChatGPT or Claude.
+- **Windows switches to Claude by itself when ChatGPT can't start** (for example when ChatGPT's usage limit is reached), as the phone already does. You can turn this off in Settings.
+- **Searches are 2 minutes apart instead of 15.** Upwork's limits stay respected: a search starts only while it fits in Upwork's hourly and daily limits, and a search still running in Claude isn't started twice.
+
+Files: Job-Assistant-1.15.3.apk (Android), Job-Assistant-Setup-1.15.3.exe (Windows) · [release page](https://github.com/web3presale-cyber/job-assistant-releases/releases/tag/v1.15.3)
+
 ## 1.15.2 (3 Dec 2026)
 
 ## Job Assistant 1.15.2 (Windows and Android)
